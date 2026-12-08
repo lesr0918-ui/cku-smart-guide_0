@@ -107,7 +107,7 @@ def get_ai_response(category: str, user_query: str) -> str:
                 max_output_tokens=1024,
                 temperature=0.1,
             ),
-            request_options={"timeout": 15}
+            request_options={"timeout": 60}
         )
 
         if not response.text:
